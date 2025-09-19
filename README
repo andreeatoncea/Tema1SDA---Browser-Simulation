@@ -1,0 +1,49 @@
+#TONCEA Andreea Catalina 314CA
+
+In acest program implementez o simulare de browser, bazat pe tab-uri si pagini
+
+Initial, imi creez browserul, lista pentru browser, santinela, tab-ul 0 si pagina generica.
+Incep prin a citi paginile de la tastatura, pe care le pun intr-un vector de pagini.
+Apoi citesc, pe rand, comenzile.
+
+1. Functia create_browser
+Creez browserul, lista dublu inlantuita cu santinela, tab-ul 0 si pagina generica.
+
+2. Functia create_new_tab
+Creez un nou tab, caruia ii asignez pagina generica, si ii asignez ca id numarul de cate ori
+este introdusa aceasta comanda.
+
+3. Functiile next si prev
+Mut tab-ul curent la urmatorul/anteriorul, verificand sa nu il mut pe santinela.
+
+4. Functia print
+Printez tab-urile in ordine, asigurandu-ma ca nu afisez santinela.
+
+5. Functia open
+Mut tab-ul curent pe cel al carui id l-am primit, verificand ca 
+acel tab sa existe si sa fie valid.
+
+6. Functia close
+Intai verific ca tab-ul sa nu fie cel cu id 0, iar apoi mut tab-ul curent
+pe cel anterior, eliberand memoria nodului eliminat din lista.
+
+7. Functiile stack_push/stack_pop
+Elimin/adaug elemente in stivele bacward/forward
+
+8. Functia open_page
+Verific daca am citit pagina cu id-ul respectiv, iar daca este valida o 
+setez ca pagina curenta.
+
+9. Functiile backward/forward
+Setez pagina anterioara/urmatoare a tab-ului curent drept pagina curenta.
+
+10. Functia print_history
+Cu ajutorul unei stive auxiliare afisez elementele stivei forward, urmate de pagina
+curenta si de elementel stivei backward
+
+11. Structurile free
+Acestea elibereaza memoria aferenta paginilor, tab-urilor, stivelor, listei si
+in final a browserului.
+
+La finalul programului eliberez memoria vectorului de pagini si inchid fisierele
+in si out.
